@@ -500,7 +500,7 @@
   "del": 15,
   "hours": [
    2,
-   1,
+   2,
    2,
    1,
    1,
@@ -524,7 +524,7 @@
    0,
    0
   ],
-  "sha": "af5e838890f7097429be26efa39147cef2d0d9f8"
+  "sha": "3c4b7bac5a1cd653d22104f2991254b6a8544bcb"
  },
  "melvin-tai/theory-of-computation-dsa": {
   "add": 1,
