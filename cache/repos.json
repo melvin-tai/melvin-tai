@@ -507,7 +507,7 @@
    0,
    2,
    0,
-   1,
+   2,
    0,
    0,
    0,
@@ -524,7 +524,7 @@
    0,
    0
   ],
-  "sha": "9130680ed28cfa7f4279e1f547431dee44386be4"
+  "sha": "a6494890df6b73683f28ddafea018bd5e451cdb4"
  },
  "melvin-tai/theory-of-computation-dsa": {
   "add": 1,
