@@ -521,10 +521,10 @@
    0,
    1,
    0,
-   0,
+   1,
    0
   ],
-  "sha": "1a878ca9494b27f5d62ff9190314d2f236f0df2d"
+  "sha": "19c3be5bcf271de3ce30293e27dd56c104e5e589"
  },
  "melvin-tai/theory-of-computation-dsa": {
   "add": 1,
